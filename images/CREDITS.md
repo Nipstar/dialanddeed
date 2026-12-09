@@ -18,6 +18,6 @@ Full-size originals are kept in `../../_originals/` (outside the deployed site).
 
 Decision (9 December 2026): the brief's rule against AI-generated images is relaxed. The owner has approved these images for use.
 
-Revision (9 December 2026): hero and problem images replaced with office photography (real photos, no AI-generated images). Originals: `../../_originals/hero-office-unsplash-pranabpictures.jpg` and `problem-office-unsplash-sara_mobasheri.jpg`. The sector, demo and other cards are unchanged.
+Revision (9 December 2026): hero and problem images replaced with office imagery (two Unsplash photos at the time). Originals: `../../_originals/hero-office-unsplash-pranabpictures.jpg` and `problem-office-unsplash-sara_mobasheri.jpg`. The sector, demo and other cards are unchanged.
 
 Update (9 December 2026): the owner replaced hero.webp and problem.webp with their own choices and added hero-mobile.webp. The earlier Unsplash photos (Pranab Debnath, Rp0z7kCkQus; Sara Mobasheri, JZjG-VV7nF0) are no longer on the site; the originals remain in `../../_originals/`. The -sm variants and og-image.jpg were regenerated from the new files. Record the real source above before launch.
