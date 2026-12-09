@@ -1,0 +1,16 @@
+# Dial & Deed site
+
+Static site. Deploy this folder as-is to Cloudflare Pages or Vercel. Preview locally with `python3 -m http.server` (root-relative links need a server, not file://).
+
+Files: index.html, privacy.html, terms.html, 404.html, style.css, site.js, robots.txt, sitemap.xml, llms.txt, favicon.svg, og-image.jpg, _headers (Cloudflare Pages/Netlify only), images/.
+`Dial & Deed Website.html` is the old single-file draft with images embedded. Delete it before deploying.
+
+## Visible [CONFIRM] placeholders to resolve
+
+- index.html: set-up time line, FAQ (AI disclosure wording, set-up time, contract, data/recordings), founder names and photos, company legal line, Cal.com link (CAL_LINK) and embed.
+- privacy.html and terms.html: company name, number, registered office, ICO number, retention periods, demo-line recording wording, contract term and notice, billing terms, price-change and terms-change notice, liability cap, order acceptance. Both pages carry a banner saying they need solicitor review.
+- images/CREDITS.md: source or generator for each image (AI images approved, brief relaxed).
+
+## Not in the JSON-LD yet (add once confirmed)
+
+Organization `sameAs` (social profiles), `founder`, full registered `address`.
