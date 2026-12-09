@@ -14,3 +14,7 @@ Files: index.html, privacy.html, terms.html, 404.html, style.css, site.js, robot
 ## Not in the JSON-LD yet (add once confirmed)
 
 Organization `sameAs` (social profiles), `founder`, full registered `address`.
+
+## Image cache busting
+
+Image URLs in the HTML carry `?v=20261209` (and the og-image meta tags). When you replace an image file under the same name, change that token everywhere so browsers fetch the new file: `sed -i '' 's/?v=20261209/?v=NEWVALUE/g' index.html privacy.html terms.html`. JSON-LD image URLs are left unversioned on purpose.
