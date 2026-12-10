@@ -7,7 +7,7 @@ Files: index.html, privacy.html, terms.html, 404.html, style.css, site.js, robot
 
 ## Visible [CONFIRM] placeholders to resolve
 
-- index.html: set-up time line, FAQ (AI disclosure wording, set-up time, contract, data/recordings), founder names and photos, company legal line, Cal.com link (CAL_LINK) and embed.
+- index.html: set-up time line, FAQ (AI disclosure wording, set-up time, contract, data/recordings), founder photos, company legal line, Cal.com link (CAL_LINK) and embed.
 - privacy.html and terms.html: company name, number, registered office, ICO number, retention periods, demo-line recording wording, contract term and notice, billing terms, price-change and terms-change notice, liability cap, order acceptance. Both pages carry a banner saying they need solicitor review.
 - images/CREDITS.md: source or generator for each image (AI images approved, brief relaxed).
 
